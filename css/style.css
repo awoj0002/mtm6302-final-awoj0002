@@ -110,3 +110,36 @@ button {
     font-weight: 700;
 }
 
+/* CATEGORIES DROPDOWN */
+
+#category {
+    width: 100%;
+    padding: 18px 10px;
+    background-color: var(--background);
+    color: var(--text);
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+}
+
+/* SAVED BUTTON */
+
+#saved {
+    width: 100%;
+    padding: 18px 15px;
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    text-align: left;
+    transition: background-color 0.3s ease;
+}
+
+#saved:hover {
+    background-color: var(--text);
+}
+
+#saved[aria-pressed="true"] {
+    background-color: var(--accent);
+    color: var(--text);
+}
+
