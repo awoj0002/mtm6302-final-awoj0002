@@ -1,0 +1,46 @@
+
+:root {
+    --primary: #385744;
+    --secondary: #A8C3A0;
+    --background: #F8F5ED;
+    --surface: #E5EBDD;
+    --accent: #DDA675;
+    --text: #26382B;
+    --white: #FFFFFF;
+
+    --heading-font: "Fredoka", sans-serif;
+    --body-font: "Nunito", sans-serif;
+}
+
+/* GLOBAL STYLES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--body-font);
+    background-color: var(--background);
+    color: var(--text);
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--heading-font);
+    font-weight: 600;
+}
+
+button, select, textarea {
+    font-family: var(--body-font);
+    font-size: 1rem;
+}
+
+button, select {
+    cursor: pointer;
+}
+
+button {
+    font-weight: 700;
+}
+
