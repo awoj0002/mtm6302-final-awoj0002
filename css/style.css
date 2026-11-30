@@ -83,4 +83,30 @@ button {
     display: none;
 }
 
+/* MAIN */
+
+.container {
+    display: grid;
+    grid-template-columns: 26% 1fr;
+    gap: 40px;
+    margin: 50px 6% 40px 3%;
+    align-items: start;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    background-color: var(--secondary);
+    border-radius: 10px;
+    padding: 65px 32px;
+    min-height: 430px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sidebar label {
+    font-size: 1rem;
+    font-weight: 700;
+}
 
