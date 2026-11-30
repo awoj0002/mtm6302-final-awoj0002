@@ -44,3 +44,25 @@ button {
     font-weight: 700;
 }
 
+/* HERO */
+
+.hero {
+    background-color: var(--primary);
+    color: var(--white);
+    min-height: 300px;
+    padding: 80px 20px;
+    border-radius: 0 0 10px 10px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    color: var(--surface);
+}
+
