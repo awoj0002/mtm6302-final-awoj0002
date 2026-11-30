@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Critters</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HERO -->
+     <header class="hero">
+        <h1>Welcome to Little Critters</h1>
+        <p>Discover and save your favorite little pets!</p>
+    </header>
+
+    <!-- FEEDBACK SECTION -->
+    <div id="feedback" role="status"></div>
+
+    <main class="container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <label for="category">Pet Category</label>
+
+            <select id="category">
+                <option value="">All Pets</option>
+                <option value="cats">Cats</option>
+                <option value="dogs">Dogs</option>
+                <option value="birds">Birds</option>
+            </select>
+
+            <button id="saved" type="button" aria-pressed="false">
+                Saved
+            </button>
+
+        </aside>
+
+        <!-- MAIN -->
+        <section class="content">
+
+            <h2>Pet Collection</h2>
+
+            <div id="pet-collection">
+                <!-- Pet cards will be displayed here -->
+            </div>
+
+            <button id="reset" type="button">
+                Reset
+            </button>
+
+        </section>
+
+    </main>
+</body>
+</html>
