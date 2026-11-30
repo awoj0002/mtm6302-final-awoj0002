@@ -184,6 +184,9 @@ button {
 }
 
 #reset {
+    display: block;
+    margin-left: auto;
+    margin-top: 5px;
     background-color: var(--accent);
     color: var(--text);
     border: none;
@@ -198,4 +201,6 @@ button {
     background-color: var(--primary);
     color: var(--white);
 }
+
+
 
