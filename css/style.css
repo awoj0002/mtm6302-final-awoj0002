@@ -327,3 +327,22 @@ textarea:focus-visible {
     margin-top: 25px;
 }
 
+/* PET INFORMATION */
+
+.pet-info {
+    margin: 15px 0;
+}
+
+.pet-info h3 {
+    font-size: 1.5rem;
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.pet-info p {
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+
+
