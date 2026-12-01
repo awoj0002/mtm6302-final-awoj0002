@@ -202,5 +202,56 @@ button {
     color: var(--white);
 }
 
+/* ACCESSIBILITY */
+
+button:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--text);
+    outline-offset: 3px;
+}
+
+/* MOBILE LAYOUT */
+
+@media screen and (max-width: 768px) {
+
+    .hero {
+        min-height: 220px;
+        padding: 50px 20px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin: 25px 20px;
+    }
+
+    .sidebar {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    #pet-collection {
+        min-height: 280px;
+        padding: 25px;
+        grid-template-columns: 1fr;
+    }
+
+    .prompt {
+        font-size: 1.75rem;
+    }
+
+    #reset {
+        width: 100%;
+    }
+}
 
 
