@@ -344,5 +344,25 @@ textarea:focus-visible {
     margin-bottom: 5px;
 }
 
+/* SAVE BUTTON */
+
+.save-btn {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    background: none;
+    border: none;
+    color: var(--primary);
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+.save-btn:hover {
+    color: var(--accent);
+}
+
+.save-btn[aria-pressed="true"] {
+    color: #B87935;
+}
 
 
