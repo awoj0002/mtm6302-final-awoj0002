@@ -396,4 +396,26 @@ textarea:focus-visible {
     background-color: var(--text);
 }
 
+/* COMMENTS DISPLAY */
+
+.comments {
+    grid-column: 1 / -1;
+    margin-top: 15px;
+}
+
+.comments h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.comment {
+    background-color: var(--background);
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.comment h4 {
+    color: var(--primary);
+}
 
