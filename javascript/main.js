@@ -16,6 +16,13 @@ const pets = [
     { id: 'tweety', name: 'Tweety', category: 'birds', image: 'images/Tweety.jpg', description: 'A little bird who loves singing' },
 ]
 
+const category = document.getElementById("category")
+const saved = document.getElementById("saved")
+const petCollection = document.getElementById("pet-collection")
+const heading = document.querySelector(".content h2")
+const feedback = document.getElementById("feedback")
+const reset = document.getElementById("reset")
+
 // Create an array of available categories
 const categories = ["cats", "dogs", "birds"]
 
