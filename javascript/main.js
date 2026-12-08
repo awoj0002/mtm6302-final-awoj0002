@@ -1,10 +1,38 @@
 // APPLICATION DATA
 
 // Create an array of pet objects with ID, name, category, image and description
+const pets = [
+    { id: 'gerbert', name: 'Gerbert', category: 'cats', image: 'images/gerbert.jpg', description: 'Just a silly little goober' },
+    { id: 'luna', name: 'Luna', category: 'cats', image: 'images/luna.jpg', description: 'Shes very elegant yes she is' },
+    { id: 'milo', name: 'Milo', category: 'cats', image: 'images/milo.jpg', description: 'A very adventurous little kitten' },
+    { id: 'grumpson', name: 'Sir Grumpson III', category: 'cats', image: 'images/Sir Grumpson III.jpg', description: 'A very grumpy kitty with a heart of gold' },
+    { id: 'dan', name: 'Dapper Dan', category: 'dogs', image: 'images/dapper dan.jpg', description: 'A charming pug with stylish personality' },
+    { id: 'jeff', name: 'Jeffrey Boneson', category: 'dogs', image: 'images/Jeffrey boneson.jpg', description: 'A charming dog who loves attention' },
+    { id: 'poobear', name: 'Poobear', category: 'dogs', image: 'images/poobear.jpg', description: 'He enjoys basking in the sun!' },
+    { id: 'twinkle', name: 'Twinkle', category: 'dogs', image: 'images/Twinkle.jpg', description: 'Shes a cheerful puppy who loves running around' },
+    { id: 'hooty', name: 'Hooty', category: 'birds', image: 'images/hooty.jpg', description: 'A quiet owl who enjoys watching everything' },
+    { id: 'mordecai', name: 'Mordecai', category: 'birds', image: 'images/mordecai.jpg', description: 'An adventurous blue jay with a rather unusual friendship with a raccoon' },
+    { id: 'rafael', name: 'Rafael', category: 'birds', image: 'images/rafael.jpg', description: 'A laidback toucan with style' },
+    { id: '12', name: 'Tweety', category: 'birds', image: 'images/Tweety.jpg', description: 'A little bird who loves singing' },
+]
+
 // Create an array of available categories
+const categories = ["Cats", "Dogs", "Birds"]
+
 // Create an array to store saved pet IDs
+let savedPets = []
+
 // Create an object to store comments for each pet
-// Store the selected category and saved view status
+let comments = {}
+
+// Store the selected category and saved favorites
+let selectedCategory = ""
+let savedFavorites = false
+
+
+
+
+
 
 
 // EVENT LISTENERS
