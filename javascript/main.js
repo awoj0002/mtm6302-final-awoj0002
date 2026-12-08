@@ -13,11 +13,11 @@ const pets = [
     { id: 'hooty', name: 'Hooty', category: 'birds', image: 'images/hooty.jpg', description: 'A quiet owl who enjoys watching everything' },
     { id: 'mordecai', name: 'Mordecai', category: 'birds', image: 'images/mordecai.jpg', description: 'An adventurous blue jay with a rather unusual friendship with a raccoon' },
     { id: 'rafael', name: 'Rafael', category: 'birds', image: 'images/rafael.jpg', description: 'A laidback toucan with style' },
-    { id: '12', name: 'Tweety', category: 'birds', image: 'images/Tweety.jpg', description: 'A little bird who loves singing' },
+    { id: 'tweety', name: 'Tweety', category: 'birds', image: 'images/Tweety.jpg', description: 'A little bird who loves singing' },
 ]
 
 // Create an array of available categories
-const categories = ["Cats", "Dogs", "Birds"]
+const categories = ["cats", "dogs", "birds"]
 
 // Create an array to store saved pet IDs
 let savedPets = []
