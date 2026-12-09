@@ -37,20 +37,33 @@ let selectedCategory = ""
 let savedFavorites = false
 
 
-
-
-
-
-
 // EVENT LISTENERS
 
 // Listen for category changes and call filterPets()
-// Listen for saved button clicks and call toggleSavedFavorites()
-// Listen for clicks inside the pet collection
-// Call toggleSave(), addComment() or clearFavorites()
-// depending on the button clicked
-// Listen for reset button clicks and call reset()
+category.addEventListener("change", filterPets)
 
+// Listen for saved button clicks and call toggleSavedFavorites()
+saved.addEventListener("click", toggleSavedFavorites)
+
+// Listen for clicks inside the pet collection
+petCollection.addEventListener("click", function(event){
+    
+    // Call toggleSave(), addComment() or clearFavorites()
+    if (event.target.classList.contains("save-btn")) {
+        toggleSave(event)
+    }
+
+    if (event.target.classList.contains("comment-btn")) {
+        addComment(event)
+    }
+
+    if (event.target.id === "clear-favorites") {
+        clearFavorites()
+    }
+})
+
+// Listen for reset button clicks and call reset()
+reset.addEventListener("click", resetState)
 
 
 // PET CATEGORIES
