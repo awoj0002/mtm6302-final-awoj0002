@@ -36,7 +36,7 @@ let comments = {}
 let selectedCategory = ""
 let savedFavorites = false
 
-
+                    
 // EVENT LISTENERS
 
 // Listen for category changes and call filterPets()
@@ -67,25 +67,40 @@ reset.addEventListener("click", resetState)
 
 
 // PET CATEGORIES
+function petFilter(){
+    // Read and store the selected category
+    selectedCategory = category.value
+    
+    // Deactivate the saved favorites
+    savedFavorites = false
+    saved.setAttribute("aria-pressed", "false")
 
-// Read and store the selected category
-// Deactivate the saved favorites
-// Filter pets based on the selected category
-// If All Pets is selected, display all pets
-// If no pets match, display an empty message
-// Update the heading and pet collection
-// Save changes to local storage
+    // Filter pets based on the selected category
+    let filteredPets = pets.filter(pet => pet.category === selectedCategory)
 
+    // If All Pets is selected, display all pets
+    if (selectedCategory === "") {
+        filteredPets = pets
+    }
 
-//PET CATEGORY FILTER
+    // Update the heading
+    if (selectedCategory === "") {
+        heading.textContent = "All Pets"
+    } else {
+        heading.textContent = category.options[category.selectedIndex].text
+    }
 
-// Read and store the selected category
-// Deactivate the saved favorites
-// Filter pets based on the selected category
-// If All Pets is selected, display all pets
-// If no pets match, display an empty message
-// Update the heading and pet collection
-// Save changes to local storage
+    // If no pets match, display an empty message
+    if (filteredPets.length === 0) {
+        petCollection.innerHTML = "<p>No pets found in this category</p>"
+    } else {
+        showPets(filteredPets)
+    }
+
+    // Save changes to local storage
+    saveState()
+}
+
 
 //PET CARDS
 
