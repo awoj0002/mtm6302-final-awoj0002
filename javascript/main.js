@@ -50,7 +50,7 @@ petCollection.addEventListener("click", function(event){
     
     // Call toggleSave(), addComment() or clearFavorites()
     if (event.target.classList.contains("save-btn")) {
-        toggleSave(event)
+        toggleSavedFavorites(event)
     }
 
     if (event.target.classList.contains("comment-btn")) {
@@ -184,7 +184,7 @@ function addComment(event){
 }
 
 //LOCAL STORAGE
-function saveState() {
+function saveState(){
 
     // Store the current application data
     const state = {
@@ -200,13 +200,38 @@ function saveState() {
 
 //SAVE AND UNSAVE FEATURE
 
-// Identify the selected pet using its ID
-// Check if the pet is already saved
-// If saved, remove its ID from the saved array
-// Otherwise, add its ID to the saved array
-// Update the star icon and aria-pressed attribute
-// Refresh the collection if the saved view is active
-// Display feedback and save changes to local storage
+function toggleSavedFavorites(event) {
+    // Identify the selected pet using its ID
+    const card = event.target.closest(".pet-card")
+    const petId = card.dataset.id
+    const button = card.querySelector(".save-btn")
+
+    // Check if the pet is already saved
+    if (savedPets.includes(petId)) {
+        // If saved, remove its ID from the saved array
+        savedPets = savedPets.filter(id => id !== petId)
+
+        // Update the star icon and aria-pressed attribute
+        button.textContent = "☆"
+        button.setAttribute("aria-pressed", "false")
+
+        showFeedback("Pet removed from favorites!", "success")
+    } else {
+        savedPets.push(petId)
+
+        button.textContent = "★"
+        button.setAttribute("aria-pressed", "true")
+
+        showFeedback("Pet added to favorites!", "success")
+    }
+    // Refresh the collection if the saved view is active
+    //will get back to it later
+
+    saveState()
+}
+
+
+
 
 // SAVED FAVORITES
 
