@@ -232,7 +232,6 @@ function toggleSave(event) {
 
 
 
-
 // SAVED FAVORITES
 
 // Toggle the saved view status
