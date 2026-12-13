@@ -131,10 +131,10 @@ function showPets(filteredPets){
             <div class="comment-section">
                 <input type="text" class="comment-input"
                     aria-label="Comment about ${pet.name}"
-                    placeholder="Add a comment...">
+                    placeholder="Say something nice..">
 
                 <button class="comment-btn" type="button">
-                    Add Comment
+                    Add comment
                 </button>
             </div>
 
