@@ -54,6 +54,7 @@ petCollection.addEventListener("click", function(event){
     }
 
     if (event.target.classList.contains("comment-btn")) {
+        
         addComment(event)
     }
 
@@ -98,7 +99,7 @@ function petFilter(){
     }
 
     // Save changes to local storage
-    saveState()
+    saveState();
 }
 
 
@@ -144,24 +145,58 @@ function showPets(filteredPets){
 }
 
 
-
-// Generate pet cards using template literals
-// Include the pet information, save star and comment input
-// Assign each card a unique pet ID
-// Display filled stars for saved pets
-// Insert the cards into the pet collection
-
-
-
 //COMMENTS
 
-// Identify the selected pet using its ID
-// Read and trim the comment input
-// If the input is empty, display an error and stop
-// Add the comment to the selected pet's comments
-// Display the updated comments as plain text
-// Clear the input and display a success message
-// Save changes to local storage
+function addComment(event){
+    
+    // Identify the selected pet using its ID
+    const card = event.target.closest(".pet-card")
+    const petId = card.dataset.id
+
+    // Read and trim the comment input
+    const input = card.querySelector(".comment-input")
+    const comment = input.value.trim()
+
+    // If the input is empty, display an error and stop
+    if (comment === "") {
+        showFeedback("Please enter a comment!", "error")
+        return
+    }
+
+    // Create a comment array if the pet doesn't have one
+    if (!comments[petId]) {
+        comments[petId] = []
+    }
+    
+    // Add the comment to the selected pet's comments
+    comments[petId].push(comment)
+
+    // Display the updated comments
+    showComments()
+
+    // Clear the input and display a success message
+    input.value = ""
+    showFeedback("Your comment was added!", "success")
+
+    // Save changes to local storage
+    saveState()
+
+}
+
+//LOCAL STORAGE
+function saveState() {
+
+    // Store the current application data
+    const state = {
+        savedPets: savedPets,
+        comments: comments,
+        selectedCategory: selectedCategory,
+        savedFavorites: savedFavorites
+    }
+
+    // Save the application data to local storage
+    localStorage.setItem("littleCrittersState", JSON.stringify(state))
+}
 
 //SAVE AND UNSAVE FEATURE
 
