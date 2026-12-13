@@ -7,7 +7,7 @@ const pets = [
     { id: 'milo', name: 'Milo', category: 'cats', image: 'images/milo.jpg', description: 'A very adventurous little kitten' },
     { id: 'grumpson', name: 'Sir Grumpson III', category: 'cats', image: 'images/Sir Grumpson III.jpg', description: 'A very grumpy kitty with a heart of gold' },
     { id: 'dan', name: 'Dapper Dan', category: 'dogs', image: 'images/dapper dan.jpg', description: 'A charming pug with stylish personality' },
-    { id: 'jeff', name: 'Jeffrey Boneson', category: 'dogs', image: 'images/Jeffrey boneson.jpg', description: 'A charming dog who loves attention' },
+    { id: 'jeff', name: 'Jeffrey Boneson', category: 'dogs', image: 'images/Jeffery boneson.jpg', description: 'A charming dog who loves attention' },
     { id: 'poobear', name: 'Poobear', category: 'dogs', image: 'images/poobear.jpg', description: 'He enjoys basking in the sun!' },
     { id: 'twinkle', name: 'Twinkle', category: 'dogs', image: 'images/Twinkle.jpg', description: 'Shes a cheerful puppy who loves running around' },
     { id: 'hooty', name: 'Hooty', category: 'birds', image: 'images/hooty.jpg', description: 'A quiet owl who enjoys watching everything' },
@@ -36,11 +36,11 @@ let comments = {}
 let selectedCategory = ""
 let savedFavorites = false
 
-                    
+
 // EVENT LISTENERS
 
 // Listen for category changes and call filterPets()
-category.addEventListener("change", filterPets)
+category.addEventListener("change", petFilter)
 
 // Listen for saved button clicks and call toggleSavedFavorites()
 saved.addEventListener("click", toggleSavedFavorites)
@@ -103,9 +103,48 @@ function petFilter(){
 
 
 //PET CARDS
+function showPets(filteredPets){
+    // Clear the pet collection container
+    petCollection.innerHTML = ""
+    
+    // Loop through the selected pets
+    for (const pet of filteredPets){
+        const isSaved = savedPets.includes(pet.id)
 
-// Clear the pet collection container
-// Loop through the selected pets
+        // Generate pet cards using template literals
+        petCollection.insertAdjacentHTML("beforeend",`
+            <article class="pet-card" data-id="${pet.id}">
+            
+            <button class="save-btn" type="button"
+                aria-label="Save ${pet.name}"
+                aria-pressed="${isSaved}">
+                ${isSaved ? "★" : "☆"}
+            </button>
+
+            <img src="${pet.image}" alt="${pet.name}">
+
+            <div class="pet-info">
+                <h3>${pet.name}</h3>
+                <p>${pet.description}</p>
+            </div>
+
+            <div class="comment-section">
+                <input type="text" class="comment-input"
+                    aria-label="Comment about ${pet.name}"
+                    placeholder="Add a comment...">
+
+                <button class="comment-btn" type="button">
+                    Add Comment
+                </button>
+            </div>
+
+            </article>
+        `)
+    }
+}
+
+
+
 // Generate pet cards using template literals
 // Include the pet information, save star and comment input
 // Assign each card a unique pet ID
