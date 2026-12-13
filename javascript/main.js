@@ -43,7 +43,7 @@ let savedFavorites = false
 category.addEventListener("change", petFilter)
 
 // Listen for saved button clicks and call toggleSavedFavorites()
-saved.addEventListener("click", toggleSavedFavorites)
+// saved.addEventListener("click", toggleSavedFavorites)
 
 // Listen for clicks inside the pet collection
 petCollection.addEventListener("click", function(event){
