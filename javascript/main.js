@@ -42,15 +42,15 @@ let savedFavorites = false
 // Listen for category changes and call filterPets()
 category.addEventListener("change", petFilter)
 
-// Listen for saved button clicks and call toggleSavedFavorites()
-saved.addEventListener("click", toggleSavedFavorites)
+// Listen for saved button clicks and call toggleSaved()
+saved.addEventListener("click", toggleSaved)
 
 // Listen for clicks inside the pet collection
 petCollection.addEventListener("click", function(event){
     
     // Call toggleSave(), addComment() or clearFavorites()
     if (event.target.classList.contains("save-btn")) {
-        toggleSavedFavorites(event)
+        toggleSaved(event)
     }
 
     if (event.target.classList.contains("comment-btn")) {
@@ -200,7 +200,7 @@ function saveState(){
 
 //SAVE AND UNSAVE FEATURE
 
-function toggleSavedFavorites(event) {
+function toggleSaved(event) {
     // Identify the selected pet using its ID
     const card = event.target.closest(".pet-card")
     const petId = card.dataset.id
