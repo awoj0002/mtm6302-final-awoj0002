@@ -254,15 +254,35 @@ function toggleSavedFavorites(){
     saveState()
 }
 
+function showSavedPets() {
+    // Filter pets using the saved pet IDs
+    const filteredPets = pets.filter(pet => savedPets.includes(pet.id))
+
+    // If empty, display the empty favorites template
+    if (filteredPets.length === 0) {
+        petCollection.innerHTML =  ` 
+            <div class="empty-state">
+                <span class="empty-icon">❤️</span>
+                <h3>No saved favorites yet!</h3>
+                <p>Save your favorite little pets to see them here.</p>
+            </div>
+        `
+            
+    }else {
+        // Otherwise, display saved pets and the Clear Favorites button
+        showPets(filteredPets)
+
+        petCollection.insertAdjacentHTML("beforeend", `
+            <div class="favorites-actions">
+                <button id="clear-favorites" type="button">
+                    Clear Favorites
+                </button>
+            </div>
+        `)
+    }
+}
 
 
-
-
-// Filter pets using the saved pet IDs
-// If empty, display the empty favorites template
-// Otherwise, display saved pets and the Clear Favorites button
-// If inactive, restore the All Pets collection
-// Save changes to local storage
 
 // CLEAR FAVORITES
 
