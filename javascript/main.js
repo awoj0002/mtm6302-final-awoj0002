@@ -368,8 +368,8 @@ function showComments() {
     }
 }
 
-
-
+//restores application data
+loadState()
 
 
 
