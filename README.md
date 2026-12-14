@@ -52,21 +52,21 @@ The information is restored when the user refreshes the application. Clearing fa
  https://www.istockphoto.com/photo/large-group-of-pets-posing-together-on-white-background-gm2220211019-636652928
 
 #### Cats 
-https://www.istockphoto.com/photos/eye-level-camera
-https://ovcpetnutrition.uoguelph.ca/category/before-the-bowl/publications/
-https://www.shutterstock.com/image-photo/cute-little-cat-sitting-on-grass-2631066185
-https://www.nationalgeographic.com/adventure/article/140127-cats-pets-animals-nation-dogs-people-science
+- https://www.istockphoto.com/photos/eye-level-camera
+- https://ovcpetnutrition.uoguelph.ca/category/before-the-bowl/publications/
+- https://www.shutterstock.com/image-photo/cute-little-cat-sitting-on-grass-2631066185
+- https://www.nationalgeographic.com/adventure/article/140127-cats-pets-animals-nation-dogs-people-science
 
 #### Dogs 
-https://www.istockphoto.com/photos/pug-dog-close-up
-https://www.dreamstime.com/photos-images/mixed-breed-dog-puppy-grey.html
-https://www.dogstrust.org.uk/dog-advice/understanding-your-dog/body-language
-https://stock.adobe.com/ca/search?k=happy+puppy&asset_id=290844781
+- https://www.istockphoto.com/photos/pug-dog-close-up
+- https://www.dreamstime.com/photos-images/mixed-breed-dog-puppy-grey.html
+- https://www.dogstrust.org.uk/dog-advice/understanding-your-dog/body-language
+- https://stock.adobe.com/ca/search?k=happy+puppy&asset_id=290844781
 
 #### Birds
-https://pixabay.com/photos/bird-owl-ornithology-animal-9266166/
-https://www.exploreworldwide.ca/blog/wildlife-breathtaking-blue-birds
-https://www.kidsburgh.org/pretty-birds-a-pair-of-toucans-just-landed-as-a-double-bill-at-the-aviary/
-https://www.nhm.ac.uk/discover/most-colourful-birds-in-the-uk.html
+- https://pixabay.com/photos/bird-owl-ornithology-animal-9266166/
+- https://www.exploreworldwide.ca/blog/wildlife-breathtaking-blue-birds
+- https://www.kidsburgh.org/pretty-birds-a-pair-of-toucans-just-landed-as-a-double-bill-at-the-aviary/
+- https://www.nhm.ac.uk/discover/most-colourful-birds-in-the-uk.html
 
 
