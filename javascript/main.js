@@ -311,11 +311,35 @@ function showFeedback(message, type){
 
 //RESET
 
-// Clear saved pets, comments and category preferences
-// Deactivate the saved view
-// Remove the application's data from local storage
-// Restore the default interface
-// Display a reset confirmation message
+function resetState(){
+    // Clear saved pets, comments and category preferences
+    savedPets = []
+    comments = {}
+    selectedCategory = ""
+
+    // Deactivate the saved view
+    savedFavorites = false
+    saved.setAttribute("aria-pressed", "false")
+
+    // Remove the application's data from local storage
+    localStorage.removeItem("littleCrittersState")
+
+    // Restore the default interface
+    category.value = ""
+    heading.textContent = "Pet Collection"
+
+    petCollection.innerHTML = `
+        <p class="prompt">
+            Click on a category in the dropdown to display pets.
+        </p>
+    `
+    // Display a reset confirmation message
+    showFeedback("Application has been reset!", "success")
+}
+
+
+
+
 
 
 
