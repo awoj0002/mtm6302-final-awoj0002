@@ -78,3 +78,5 @@ The information is restored when the user refreshes the application. Clearing fa
 
 ## Client Feedback 
 "Overall, I think the application meets my expectations nicely. The design is visually appealing, organized, and easy to navigate. The functionality works well, and the features are straightforward to use."
+
+No further fixes/changes are required.
