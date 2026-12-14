@@ -80,3 +80,37 @@ The information is restored when the user refreshes the application. Clearing fa
 "Overall, I think the application meets my expectations nicely. The design is visually appealing, organized, and easy to navigate. The functionality works well, and the features are straightforward to use."
 
 No further fixes/changes are required.
+
+## Technical Summary
+All Javascript functionality is implemented in javascript/main.js
+
+- Variables and constants: let and const are used to store application data, DOM elements and user preferences
+
+- Arrays and objects: The pets array stores pet objects, savedPets stores favorite pet ID's and comments store user comments
+
+- Functions: Functions such as petFilter(), showPets() and toggleSave() handle different application features
+
+- Loops: for...of loops are used in showPets() and showComments() to display pets and comments
+
+- Conditionals: if and else statements are used to validate comments, filter pets and check saved favorites
+
+- Array Methods: filter(), includes(), and push() are used to manage pet categories, favorites and comments
+
+- DOM Manipulation: getElementById(), querySelector(), innerHTML and textContent are used to update the interface
+
+- Event Listeners: addEventListener() handles button clicks and category changes
+
+- Event Delegation: A click listener on petCollection handles save, comment and clear favorites actions
+
+- Template Literals: Used in showPets() to dynamically generate pet cards.
+
+- Local Storage and JSON: saveState(), loadState() and resetState() manage persistent application data using Local Storage, JSON.stringify() and JSON.parse()
+
+## Reflection
+As a client, I communicated my vision through a project brief outlining its purpose, features and design expectations. I learned the importance of setting realistic requirements as some of my proposed features were too ambitious for the project's scope.
+
+As a developer i worked on Little Critters and translated the client's requirements into a functional web app. One of my biggest challenges was implementing the save feature and ensuring that saved items were displayed correctly in the saved favorites section and remaind saved after refreshing the page.
+
+Overall, this project helped me improve my Javascript, problem-solving and communication skills. I also learned the importance of planning, managing project scope and testing an application to make sure it meets the client's expectations.
+
+
