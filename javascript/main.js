@@ -234,9 +234,30 @@ function toggleSave(event) {
 
 // SAVED FAVORITES
 
-// Toggle the saved view status
-// Update the saved button appearance and aria-pressed attribute
-// If active, change the heading to Favorites
+function toggleSavedFavorites(){
+    // Toggle the saved view status
+    savedFavorites = !savedFavorites
+
+    // Update the saved button appearance and aria-pressed attribute
+    saved.setAttribute("aria-pressed", savedFavorites)
+    if (savedFavorites) {
+        
+        heading.textContent = "Favorites"
+
+        //display saved pets
+        showSavedPets()
+    } else {
+        // Restore the all Pets collection
+        category.value = ""
+        petFilter()
+    }
+    saveState()
+}
+
+
+
+
+
 // Filter pets using the saved pet IDs
 // If empty, display the empty favorites template
 // Otherwise, display saved pets and the Clear Favorites button
