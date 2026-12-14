@@ -66,6 +66,8 @@ petCollection.addEventListener("click", function(event){
 // Listen for reset button clicks and call reset()
 reset.addEventListener("click", resetState)
 
+const commentSection= document.getElementById("comments")
+
 
 // PET CATEGORIES
 function petFilter(){
