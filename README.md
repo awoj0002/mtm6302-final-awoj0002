@@ -69,4 +69,9 @@ The information is restored when the user refreshes the application. Clearing fa
 - https://www.kidsburgh.org/pretty-birds-a-pair-of-toucans-just-landed-as-a-double-bill-at-the-aviary/
 - https://www.nhm.ac.uk/discover/most-colourful-birds-in-the-uk.html
 
-
+## Currently Known Limitations
+- This application only contains a fixed collection of 12 pets
+- Users cannot upload or create new pet profiles
+- User data is stored locally and cannot be synchronized across different devices or browsers
+- Clearing the browser's Local storage will remove saved application data
+- Comments are private the user's browser
