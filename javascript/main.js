@@ -262,7 +262,7 @@ function showSavedPets() {
     if (filteredPets.length === 0) {
         petCollection.innerHTML =  ` 
             <div class="empty-state">
-                <span class="empty-icon">❤️</span>
+                <span class="empty-icon">⭐</span>
                 <h3>No saved favorites yet!</h3>
                 <p>Save your favorite little pets to see them here.</p>
             </div>
@@ -282,19 +282,32 @@ function showSavedPets() {
     }
 }
 
-
-
 // CLEAR FAVORITES
+function clearFavorites() {
+    // Empty the saved pets array without deleting comments
+    savedPets = []
 
-// Empty the saved pets array without deleting comments
-// Display the empty favorites message
-// Display confirmation and save changes to local storage
+    // Display the empty favorites message
+    showSavedPets()
+
+    // Display confirmation and save changes to local storage
+    showFeedback("All favorites have been cleared!", "success")
+    saveState()
+}
+
+
+
 
 // FEEDBACK
+function showFeedback(message, type){
+    // Display message in the feedback section
+    feedback.textContent = message
 
-// Receive a message and feedback type
-// Display the message in the feedback section
-// Apply the appropriate success or error class
+    // Apply the appropriate success or error class
+    feedback.className = type
+}
+
+
 
 //RESET
 
