@@ -10,7 +10,7 @@ Little Critters is a simple web application designed for people who enjoy pet co
 - Save
 - Saved
 
-## Little Critters site
+## Little Critters Site
 https://awoj0002.github.io/mtm6302-final-awoj0002/
 
 ## Setup 
