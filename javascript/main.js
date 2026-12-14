@@ -342,6 +342,31 @@ function resetState(){
     showFeedback("Application has been reset!", "success")
 }
 
+function loadState() {
+    //Get saved data from local storage
+    const storedData = localStorage.getItem("littleCrittersState")
+
+    // Check if saved data exists
+    if (storedData) {
+        const state = JSON.parse(storedData)
+
+        savedPets = state.savedPets
+        comments = state.comments
+        selectedCategory = state.selectedCategory
+        savedFavorites = state.savedFavorites
+        category.value = selectedCategory
+
+        if (savedFavorites) {
+            heading.textContent = "Favorites"
+            saved.setAttribute("aria-pressed", "true")
+            showSavedPets()
+        } else {
+            petFilter()
+        }
+        showComments()
+    }
+}
+
 function showComments() {
     commentSection.innerHTML = ""
 
