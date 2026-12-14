@@ -14,7 +14,7 @@ Little Critters is a simple web application designed for people who enjoy pet co
 https://awoj0002.github.io/mtm6302-final-awoj0002/
 
 ## Setup 
-- Clone github repo
+- Clone the github repo
 - Open the project folder in VS code
 - Open index.html and click on the the live server to open the application in your web browser
 - No additional installations required
@@ -26,3 +26,47 @@ https://awoj0002.github.io/mtm6302-final-awoj0002/
 - Click the Saved button to view your favorited pets
 - Click Clear Favorites to remove saved pets
 - Click on the Reset button to clear application data and return to its default state
+
+## Data Sources
+This application uses uses a locally defined javascript array containing 12 pets across 3 different categories. Each pet comes with a unique ID, name, category, image and description
+
+All pet images are stored locally in the images folder. This application does not use an external API.
+
+## Local Storage
+This application uses the browser's Local Storage to store user data under the key LittleCrittersState.
+
+Here's what's being saved:
+- Pet ID's
+- User comments
+- Last selected pet categories
+- Saved favorites
+
+The information is restored when the user refreshes the application. Clearing favorites only removes saved pets, while restting the application removes all stored application data.
+
+## Credits
+
+- Client: Sofia Silvaluna
+- Fonts: Fredoka and Nunito from Google Fonts
+- Pet and hero images:
+#### Hero
+ https://www.istockphoto.com/photo/large-group-of-pets-posing-together-on-white-background-gm2220211019-636652928
+
+#### Cats 
+https://www.istockphoto.com/photos/eye-level-camera
+https://ovcpetnutrition.uoguelph.ca/category/before-the-bowl/publications/
+https://www.shutterstock.com/image-photo/cute-little-cat-sitting-on-grass-2631066185
+https://www.nationalgeographic.com/adventure/article/140127-cats-pets-animals-nation-dogs-people-science
+
+#### Dogs 
+https://www.istockphoto.com/photos/pug-dog-close-up
+https://www.dreamstime.com/photos-images/mixed-breed-dog-puppy-grey.html
+https://www.dogstrust.org.uk/dog-advice/understanding-your-dog/body-language
+https://stock.adobe.com/ca/search?k=happy+puppy&asset_id=290844781
+
+#### Birds
+https://pixabay.com/photos/bird-owl-ornithology-animal-9266166/
+https://www.exploreworldwide.ca/blog/wildlife-breathtaking-blue-birds
+https://www.kidsburgh.org/pretty-birds-a-pair-of-toucans-just-landed-as-a-double-bill-at-the-aviary/
+https://www.nhm.ac.uk/discover/most-colourful-birds-in-the-uk.html
+
+
