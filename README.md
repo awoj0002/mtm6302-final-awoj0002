@@ -75,3 +75,6 @@ The information is restored when the user refreshes the application. Clearing fa
 - User data is stored locally and cannot be synchronized across different devices or browsers
 - Clearing the browser's Local storage will remove saved application data
 - Comments are private the user's browser
+
+## Client Feedback 
+"Overall, I think the application meets my expectations nicely. The design is visually appealing, organized, and easy to navigate. The functionality works well, and the features are straightforward to use."
