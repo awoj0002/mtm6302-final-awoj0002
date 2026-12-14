@@ -323,6 +323,9 @@ function resetState(){
     savedFavorites = false
     saved.setAttribute("aria-pressed", "false")
 
+    // Clear comment section
+    commentSection.innerHTML = ""    
+
     // Remove the application's data from local storage
     localStorage.removeItem("littleCrittersState")
 
@@ -339,7 +342,31 @@ function resetState(){
     showFeedback("Application has been reset!", "success")
 }
 
+function showComments() {
+    commentSection.innerHTML = ""
 
+    // Loop through the pet array
+    for (const pet of pets){
+        
+        if (comments[pet.id]){
+            // Loop through the pet's comments
+            for (const comment of comments[pet.id]){
+                
+                const commentBox = document.createElement("div")
+                commentBox.classList.add("comment")
+
+                const name = document.createElement("h4")
+                name.textContent = pet.name
+
+                const text = document.createElement("p")
+                text.textContent = comment
+
+                commentBox.append(name, text)
+                commentSection.append(commentBox)
+            }
+        }
+    }
+}
 
 
 
